@@ -1,4 +1,3 @@
-##### _October 27 2026_
 
 ## Getting Started
 
